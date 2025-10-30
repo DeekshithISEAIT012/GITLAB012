@@ -1,0 +1,4 @@
+maib()
+{
+  printf("welcome to information science")
+  }
